@@ -1,0 +1,2 @@
+Hello, try-with-resources!
+This automatically closes the file.
